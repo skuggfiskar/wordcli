@@ -1,0 +1,7 @@
+CLAUDE.md
+
+# Rust
+target/
+
+# Generated data (JSON intermediates, not the final binary)
+data/*.json
